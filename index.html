@@ -1,18 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="description"
-        content="Abhinav Kumar Maurya — Computer Science Engineering student, developer and technology enthusiast."
-    >
+    <meta name="description" content="Abhinav Kumar Maurya — Third-year Information Technology student specializing in full-stack web development, Python, databases and WordPress.">
 
-    <meta
-        name="keywords"
-        content="Abhinav Kumar Maurya, Computer Science, Web Developer, Python, C, MySQL, Software Developer"
-    >
+    <meta name="keywords" content="Abhinav Kumar Maurya, Information Technology, Python, C, JavaScript, React, Node.js, Express, WordPress, MySQL, MongoDB, Web Developer">
 
     <meta name="author" content="Abhinav Kumar Maurya">
 
@@ -20,25 +15,16 @@
 
     <link rel="stylesheet" href="style.css">
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet"
-    >
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
 
-<!-- =====================================================
-     NAVBAR
-===================================================== -->
+<!-- NAVBAR -->
 
 <header class="navbar">
-
     <div class="container nav-container">
 
         <a href="#home" class="logo">
@@ -46,1139 +32,799 @@
         </a>
 
         <nav class="nav-links" id="navLinks">
-
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#education">Education</a>
             <a href="#contact">Contact</a>
-
         </nav>
 
         <div class="nav-actions">
 
-            <button
-                class="theme-toggle"
-                id="themeToggle"
-                aria-label="Toggle theme"
-            >
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
                 <i class="fa-solid fa-moon"></i>
             </button>
 
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                aria-label="Open menu"
-            >
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
                 <i class="fa-solid fa-bars"></i>
             </button>
+
+        </div>
+    </div>
+</header>
+
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-grid">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                <span class="status-dot"></span>
+                Third-Year Information Technology Student
+            </p>
+
+            <h1>
+                Building things<br>
+                <span class="gradient-text">
+                    worth exploring.
+                </span>
+            </h1>
+
+            <p class="hero-description">
+                I'm Abhinav Kumar Maurya, a third-year Information
+                Technology student focused on full-stack web
+                development, Python programming, database management,
+                WordPress solutions and building useful real-world
+                products.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn btn-primary">
+                    View Projects
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="assets/Abhinav_Kumar_Maurya_Resume.pdf"
+                   class="btn btn-secondary"
+                   download>
+
+                    <i class="fa-solid fa-file-arrow-down"></i>
+                    Download Resume
+
+                </a>
+
+            </div>
+
+            <div class="social-links">
+
+                <a href="https://github.com/Abhinav9517"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/abhinav-kumar-maurya-4778b5266/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:abhinavmaurya115@gmail.com"
+                   aria-label="Email">
+
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CODE WINDOW -->
+
+        <div class="hero-visual">
+
+            <div class="code-window">
+
+                <div class="window-header">
+
+                    <div class="window-buttons">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <span class="window-title">
+                        developer.js
+                    </span>
+
+                </div>
+
+                <div class="code-content">
+
+<pre><code><span class="purple">const</span> developer = {
+
+    name: <span class="green">"Abhinav Kumar Maurya"</span>,
+
+    role: <span class="green">"IT Student"</span>,
+
+    skills: [
+
+        <span class="green">"Python"</span>,
+        <span class="green">"C"</span>,
+        <span class="green">"JavaScript"</span>,
+        <span class="green">"React"</span>,
+        <span class="green">"Node.js"</span>,
+        <span class="green">"MySQL"</span>,
+        <span class="green">"MongoDB"</span>
+
+    ],
+
+    mindset:
+        <span class="green">"Keep Exploring"</span>
+
+};</code></pre>
+
+                </div>
+
+            </div>
+
+            <div class="floating-card card-one">
+                <i class="fa-solid fa-code"></i>
+                <span>Build</span>
+            </div>
+
+            <div class="floating-card card-two">
+                <i class="fa-solid fa-terminal"></i>
+                <span>Explore</span>
+            </div>
 
         </div>
 
     </div>
 
-</header>
+</section>
 
 
-<!-- =====================================================
-     MAIN
-===================================================== -->
+<!-- ABOUT SECTION -->
 
-<main>
+<section class="section" id="about">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-number">01</span>
+
+            <div>
+                <p class="section-label">About Me</p>
+
+                <h2>
+                    Curious by nature.<br>
+                    Developer by choice.
+                </h2>
+            </div>
+
+        </div>
 
 
-    <!-- =================================================
-         HERO
-    ================================================== -->
+        <div class="about-grid">
 
-    <section class="hero" id="home">
+            <div class="about-text">
 
-        <div class="hero-grid">
-
-
-            <!-- HERO CONTENT -->
-
-            <div class="hero-content">
-
-                <p class="eyebrow">
-
-                    <span class="status-dot"></span>
-
-                    Information Technology Student
-
+                <p>
+                    I'm a third-year Information Technology student
+                    who enjoys understanding how technology works
+                    and turning ideas into practical software projects.
                 </p>
 
+                <p>
+                    My technical experience includes Python, C,
+                    JavaScript, React, Node.js, Express, WordPress,
+                    SQL, MySQL and MongoDB.
+                </p>
 
-                <h1>
+                <p>
+                    I enjoy building responsive web applications,
+                    working with databases, developing useful tools
+                    and exploring new technologies.
+                </p>
 
-                    Building things<br>
+                <p>
+                    I believe the best way to learn technology is
+                    to build things, understand how they work,
+                    and continuously improve them.
+                </p>
 
-                    <span class="gradient-text">
-                        worth exploring.
+            </div>
+
+
+            <div class="about-stats">
+
+                <div class="stat-card">
+
+                    <span class="stat-number">01</span>
+
+                    <span class="stat-title">
+                        Programming
                     </span>
 
-                </h1>
+                    <p>Python and C programming</p>
+
+                </div>
 
 
-                <p class="hero-description">
+                <div class="stat-card">
 
-                    I'm Abhinav Kumar Maurya, a Information Technology student interested in software
-                    development, web technologies, databases,
-                    cybersecurity and building useful real-world
-                    products.
+                    <span class="stat-number">02</span>
 
+                    <span class="stat-title">
+                        Web Development
+                    </span>
+
+                    <p>React, Node.js, Express and WordPress</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <span class="stat-number">03</span>
+
+                    <span class="stat-title">
+                        Database Management
+                    </span>
+
+                    <p>MySQL, MongoDB and SQL</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section class="section skills-section" id="skills">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-number">02</span>
+
+            <div>
+                <p class="section-label">Technical Skills</p>
+
+                <h2>
+                    Technologies I<br>
+                    work with.
+                </h2>
+            </div>
+
+        </div>
+
+
+        <div class="skills-grid">
+
+
+            <!-- PROGRAMMING -->
+
+            <div class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <h3>Programming Languages</h3>
+
+                <div class="skill-list">
+                    <span>Python</span>
+                    <span>C</span>
+                    <span>JavaScript</span>
+                    <span>SQL</span>
+                </div>
+
+            </div>
+
+
+            <!-- WEB DEVELOPMENT -->
+
+            <div class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+
+                <h3>Web Development</h3>
+
+                <div class="skill-list">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>Express</span>
+                    <span>Tailwind CSS</span>
+                    <span>REST APIs</span>
+                </div>
+
+            </div>
+
+
+            <!-- CMS -->
+
+            <div class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-brands fa-wordpress"></i>
+                </div>
+
+                <h3>CMS & Web Solutions</h3>
+
+                <div class="skill-list">
+                    <span>WordPress</span>
+                    <span>Responsive Design</span>
+                    <span>UI Optimization</span>
+                </div>
+
+            </div>
+
+
+            <!-- DATABASE -->
+
+            <div class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+
+                <h3>Databases & Tools</h3>
+
+                <div class="skill-list">
+                    <span>MySQL</span>
+                    <span>MongoDB</span>
+                    <span>SQL</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                    <span>Figma</span>
+                </div>
+
+            </div>
+
+
+            <!-- CORE CONCEPTS -->
+
+            <div class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+
+                <h3>Core Concepts</h3>
+
+                <div class="skill-list">
+                    <span>Data Structures</span>
+                    <span>Algorithms</span>
+                    <span>OOP</span>
+                    <span>DBMS</span>
+                    <span>Web Security Basics</span>
+                </div>
+
+            </div>
+
+
+            <!-- ADDITIONAL -->
+
+            <div class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+
+                <h3>Additional Experience</h3>
+
+                <div class="skill-list">
+                    <span>IoT Integration</span>
+                    <span>Video Editing</span>
+                    <span>CLI Development</span>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section class="section" id="projects">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-number">03</span>
+
+            <div>
+                <p class="section-label">Projects</p>
+
+                <h2>
+                    Things I've<br>
+                    been building.
+                </h2>
+            </div>
+
+        </div>
+
+
+        <div class="projects-grid">
+
+
+            <!-- PROJECT 1 -->
+
+            <article class="project-card featured">
+
+                <div class="project-top">
+
+                    <span class="project-number">01</span>
+
+                    <div class="project-links">
+
+                        <a href="https://github.com/Abhinav9517/WebInfo"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="WebInfo GitHub repository">
+
+                            <i class="fa-brands fa-github"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                </div>
+
+
+                <h3>
+                    WebInfo – Website Intelligence & Security Analysis CLI
+                </h3>
+
+
+                <p>
+                    Built a Command-Line Interface (CLI) tool in Python
+                    to analyze website intelligence, domain metrics
+                    and web security parameters.
+
+                    Implemented modules to fetch and parse network
+                    headers, SSL certificates and site performance
+                    metadata automatically.
+
+                    Optimized execution speed and error-handling
+                    logic for processing command-line queries.
                 </p>
 
 
-                <!-- HERO BUTTONS -->
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>CLI</span>
+                    <span>HTTP</span>
+                    <span>SSL</span>
+                </div>
 
-                <div class="hero-buttons">
-
-
-                    <!-- PROJECTS -->
-
-                    <a
-                        href="#projects"
-                        class="btn btn-primary"
-                    >
-
-                        View Projects
-
-                        <i class="fa-solid fa-arrow-right"></i>
-
-                    </a>
+            </article>
 
 
-                    <!-- RESUME -->
 
-                    <a
-                        href="assets/Abhinav_Kumar_Maurya_Resume.pdf"
-                        class="btn btn-secondary"
-                        download
-                    >
+            <!-- PROJECT 2 -->
 
-                        <i class="fa-solid fa-file-arrow-down"></i>
+            <article class="project-card">
 
-                        Download Resume
+                <div class="project-top">
 
-                    </a>
+                    <span class="project-number">02</span>
 
                 </div>
 
 
-                <!-- SOCIAL LINKS -->
-
-                <div class="social-links">
-
-
-                    <!-- Replace with your GitHub URL -->
-
-                    <a
-                        href="https://github.com/Abhinav9517"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="GitHub"
-                    >
-
-                        <i class="fa-brands fa-github"></i>
-
-                    </a>
-
-
-                    <!-- Replace with your LinkedIn URL -->
-
-                    <a
-                        href="https://www.linkedin.com/in/abhinav-kumar-maurya-4778b5266/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BH6HZyMLBQ2CI%2BlxyQYlKxg%3D%3D"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="LinkedIn"
-                    >
-
-                        <i class="fa-brands fa-linkedin"></i>
-
-                    </a>
-
-
-                    <!-- Replace with your email -->
-
-                    <a
-                        href="mailto:abhinavmaurya115@gmail.com"
-                        aria-label="Email"
-                    >
-
-                        <i class="fa-solid fa-envelope"></i>
-
-                    </a>
-
+                <div class="project-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
                 </div>
 
-            </div>
+
+                <h3>
+                    E-Commerce Web Application
+                </h3>
 
 
-            <!-- CODE VISUAL -->
+                <p>
+                    Developed an interactive online shopping platform
+                    featuring product catalogs, dynamic cart updates
+                    and responsive user interfaces.
 
-            <div class="hero-visual">
+                    Integrated modern UI components and CSS layouts
+                    for cross-browser compatibility and mobile
+                    rendering.
 
-                <div class="code-window">
-
-
-                    <!-- WINDOW HEADER -->
-
-                    <div class="window-header">
-
-                        <div class="window-buttons">
-
-                            <span></span>
-                            <span></span>
-                            <span></span>
-
-                        </div>
-
-                        <span class="window-title">
-                            developer.js
-                        </span>
-
-                    </div>
+                    Implemented JavaScript event handling, cart
+                    pricing logic and product filtering workflows.
+                </p>
 
 
-                    <!-- CODE -->
+                <div class="tech-stack">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Responsive Design</span>
+                </div>
 
-                    <div class="code-content">
+            </article>
 
-<pre><code><span class="purple">const</span> developer = {
 
-    name: <span class="green">"Abhinav"</span>,
 
-    role: <span class="green">
-        "CS Student"
-    </span>,
+            <!-- PROJECT 3 -->
 
-    skills: [
+            <article class="project-card">
 
-        <span class="green">"C"</span>,
+                <div class="project-top">
 
-        <span class="green">"Python"</span>,
+                    <span class="project-number">03</span>
 
-        <span class="green">
-            "Web Development"
-        </span>,
+                    <div class="project-links">
 
-        <span class="green">
-            "MySQL"
-        </span>
+                        <a href="https://github.com/Abhinav9517/message-portrait-studio"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Message Portrait Studio GitHub repository">
 
-    ],
+                            <i class="fa-brands fa-github"></i>
 
-    mindset:
-        <span class="green">
-            "Keep Exploring"
-        </span>
-
-};</code></pre>
+                        </a>
 
                     </div>
 
                 </div>
 
 
-                <!-- FLOATING CARDS -->
-
-                <div class="floating-card card-one">
-
-                    <i class="fa-solid fa-code"></i>
-
-                    <span>Build</span>
-
+                <div class="project-icon">
+                    <i class="fa-solid fa-palette"></i>
                 </div>
 
 
-                <div class="floating-card card-two">
+                <h3>
+                    Message Portrait Studio & 3D Viewer
+                </h3>
 
-                    <i class="fa-solid fa-terminal"></i>
 
-                    <span>Explore</span>
+                <p>
+                    Engineered a visual canvas tool that transforms
+                    user text into custom photo-art rendering and
+                    interactive visual outputs.
 
+                    Integrated React and JavaScript workflows using
+                    Vite to power dynamic state changes and rendering
+                    components.
+
+                    Designed modular UI components to improve
+                    interaction responsiveness.
+                </p>
+
+
+                <div class="tech-stack">
+                    <span>JavaScript</span>
+                    <span>HTML5</span>
+                    <span>React</span>
+                    <span>Canvas</span>
+                    <span>Vite</span>
                 </div>
 
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section class="section education-section" id="education">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-number">04</span>
+
+            <div>
+                <p class="section-label">Education</p>
+
+                <h2>
+                    My academic<br>
+                    journey.
+                </h2>
             </div>
 
         </div>
 
-    </section>
+
+        <div class="timeline">
 
 
+            <!-- BTECH -->
 
-    <!-- =================================================
-         ABOUT
-    ================================================== -->
+            <div class="timeline-item">
 
-    <section class="section" id="about">
+                <div class="timeline-dot"></div>
 
-        <div class="container">
+                <div class="timeline-content">
 
+                    <span class="timeline-date">
+                        August 2024 – Present
+                    </span>
 
-            <div class="section-heading">
+                    <h3>
+                        Bachelor of Technology (B.Tech)
+                    </h3>
 
-                <span class="section-number">
-                    01
-                </span>
+                    <h4>
+                        Information Technology
+                    </h4>
 
-                <div>
-
-                    <p class="section-label">
-                        About Me
+                    <p class="institution">
+                        Dr. A.P.J. Abdul Kalam Technical University,
+                        Lucknow, Uttar Pradesh
                     </p>
-
-                    <h2>
-                        Curious by nature.<br>
-                        Developer by choice.
-                    </h2>
 
                 </div>
 
             </div>
 
 
-            <div class="about-grid">
 
+            <!-- INTERMEDIATE -->
 
-                <div class="about-text">
+            <div class="timeline-item">
 
-                    <p>
+                <div class="timeline-dot"></div>
 
-                        I'm a Information Technology student
-                        who enjoys understanding how technology works
-                        and turning ideas into practical projects.
+                <div class="timeline-content">
 
+                    <span class="timeline-date">
+                        June 2021 – April 2022
+                    </span>
+
+                    <h3>
+                        Intermediate (Class XII)
+                    </h3>
+
+                    <h4>
+                        Physics, Chemistry & Mathematics
+                    </h4>
+
+                    <p class="institution">
+                        Gangotri Devi Inter College (GDIC),
+                        Sikanderpur, Ballia, Uttar Pradesh
                     </p>
-
-
-                    <p>
-
-                        My interests include programming, web
-                        development, databases, cybersecurity and
-                        software engineering. I enjoy learning
-                        through hands-on projects and experimenting
-                        with new technologies.
-
-                    </p>
-
-
-                    <p>
-
-                        I believe the best way to learn technology is
-                        to build things, understand how they work,
-                        and continuously improve them.
-
-                    </p>
-
-                </div>
-
-
-                <div class="about-stats">
-
-
-                    <div class="stat-card">
-
-                        <span class="stat-number">
-                            01
-                        </span>
-
-                        <span class="stat-title">
-                            Programming
-                        </span>
-
-                        <p>
-                            C and Python
-                        </p>
-
-                    </div>
-
-
-                    <div class="stat-card">
-
-                        <span class="stat-number">
-                            02
-                        </span>
-
-                        <span class="stat-title">
-                            Web Development
-                        </span>
-
-                        <p>
-                            Building practical web projects
-                        </p>
-
-                    </div>
-
-
-                    <div class="stat-card">
-
-                        <span class="stat-number">
-                            03
-                        </span>
-
-                        <span class="stat-title">
-                            Exploration
-                        </span>
-
-                        <p>
-                            Technology, projects and new perspectives
-                        </p>
-
-                    </div>
 
                 </div>
 
             </div>
+
+
+
+            <!-- HIGH SCHOOL -->
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        June 2019 – April 2020
+                    </span>
+
+                    <h3>
+                        High School (Class X)
+                    </h3>
+
+                    <p class="institution">
+                        Gangotri Devi Inter College (GDIC),
+                        Sikanderpur, Ballia, Uttar Pradesh
+                    </p>
+
+                </div>
+
+            </div>
+
 
         </div>
 
-    </section>
+    </div>
+
+</section>
 
 
+<!-- RESUME SECTION -->
 
-    <!-- =================================================
-         SKILLS
-    ================================================== -->
+<section class="section resume-section" id="resume">
 
-    <section class="section skills-section" id="skills">
+    <div class="container">
 
-        <div class="container">
+        <div class="resume-box">
+
+            <div class="resume-icon">
+                <i class="fa-solid fa-file-lines"></i>
+            </div>
 
 
-            <div class="section-heading">
+            <div class="resume-content">
 
-                <span class="section-number">
-                    02
-                </span>
+                <p class="section-label">
+                    Resume
+                </p>
 
-                <div>
+                <h2>
+                    Want the complete picture?
+                </h2>
 
-                    <p class="section-label">
-                        Skills
-                    </p>
-
-                    <h2>
-                        Technologies I<br>
-                        work with.
-                    </h2>
-
-                </div>
+                <p>
+                    Download my resume for a concise overview
+                    of my education, technical skills, projects
+                    and professional background.
+                </p>
 
             </div>
 
 
-            <div class="skills-grid">
+            <div class="resume-actions">
 
+                <a href="assets/Abhinav_Kumar_Maurya_Resume.pdf"
+                   class="btn btn-primary"
+                   download>
 
-                <!-- C -->
+                    <i class="fa-solid fa-download"></i>
+                    Download Resume
 
-                <div class="skill-card">
+                </a>
 
-                    <div class="skill-icon">
 
-                        <i class="fa-solid fa-c"></i>
+                <a href="assets/Abhinav_Kumar_Maurya_Resume.pdf"
+                   class="btn btn-secondary"
+                   target="_blank"
+                   rel="noopener noreferrer">
 
-                    </div>
-
-                    <h3>
-                        C Programming
-                    </h3>
-
-                    <div class="skill-list">
-
-                        <span>C</span>
-                        <span>Data Structures</span>
-                        <span>Algorithms</span>
-                        <span>Problem Solving</span>
-
-                    </div>
-
-                </div>
-
-
-                <!-- PYTHON -->
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-
-                        <i class="fa-brands fa-python"></i>
-
-                    </div>
-
-                    <h3>
-                        Python
-                    </h3>
-
-                    <div class="skill-list">
-
-                        <span>Python</span>
-                        <span>OOP</span>
-                        <span>CLI</span>
-                        <span>Automation</span>
-
-                    </div>
-
-                </div>
-
-
-                <!-- WEB DEVELOPMENT -->
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-
-                        <i class="fa-solid fa-globe"></i>
-
-                    </div>
-
-                    <h3>
-                        Web Development
-                    </h3>
-
-                    <div class="skill-list">
-
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>HTTP</span>
-                        <span>REST APIs</span>
-
-                    </div>
-
-                </div>
-
-
-                <!-- MYSQL -->
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-
-                        <i class="fa-solid fa-database"></i>
-
-                    </div>
-
-                    <h3>
-                        MySQL Database
-                    </h3>
-
-                    <div class="skill-list">
-
-                        <span>MySQL</span>
-                        <span>SQL</span>
-                        <span>Database Design</span>
-                        <span>CRUD</span>
-
-                    </div>
-
-                </div>
-
-
-                <!-- GIT -->
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-
-                        <i class="fa-brands fa-git-alt"></i>
-
-                    </div>
-
-                    <h3>
-                        Developer Tools
-                    </h3>
-
-                    <div class="skill-list">
-
-                        <span>Git</span>
-                        <span>GitHub</span>
-                        <span>Linux</span>
-                        <span>VS Code</span>
-                        <span>CLI</span>
-
-                    </div>
-
-                </div>
-
-
-                <!-- CYBERSECURITY -->
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-
-                        <i class="fa-solid fa-shield-halved"></i>
-
-                    </div>
-
-                    <h3>
-                        Cybersecurity
-                    </h3>
-
-                    <div class="skill-list">
-
-                        <span>Web Security</span>
-                        <span>HTTP</span>
-                        <span>OWASP</span>
-                        <span>Burp Suite</span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- =================================================
-         PROJECTS
-    ================================================== -->
-
-    <section class="section" id="projects">
-
-        <div class="container">
-
-
-            <div class="section-heading">
-
-                <span class="section-number">
-                    03
-                </span>
-
-                <div>
-
-                    <p class="section-label">
-                        Projects
-                    </p>
-
-                    <h2>
-                        Things I've<br>
-                        been building.
-                    </h2>
-
-                </div>
-
-            </div>
-
-
-            <div class="projects-grid">
-
-
-                <!-- WEBINFO -->
-
-                <article class="project-card featured">
-
-
-                    <div class="project-top">
-
-                        <span class="project-number">
-                            01
-                        </span>
-
-                        <div class="project-links">
-
-                            <a
-                                href="https://github.com/Abhinav9517/WebInfo"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label="WebInfo GitHub repository"
-                            >
-
-                                <i class="fa-brands fa-github"></i>
-
-                            </a>
-
-                            <a
-                                href="https://github.com/Abhinav9517/WebInfo"
-                                aria-label="WebInfo live project"
-                            >
-
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="project-icon">
-
-                        <i class="fa-solid fa-magnifying-glass-chart"></i>
-
-                    </div>
-
-
-                    <h3>
-                        WebInfo
-                    </h3>
-
-
-                    <p>
-
-                        A Python-based CLI website information and
-                        analysis tool that extracts useful information
-                        from web pages, including links, images,
-                        metadata and security-focused information.
-
-                    </p>
-
-
-                    <div class="tech-stack">
-
-                        <span>Python</span>
-                        <span>Typer</span>
-                        <span>BeautifulSoup</span>
-                        <span>HTTPX</span>
-
-                    </div>
-
-                </article>
-
-
-
-                <!-- RURAL ORDERING -->
-
-                <article class="project-card">
-
-
-                    <div class="project-top">
-
-                        <span class="project-number">
-                            02
-                        </span>
-
-                        <div class="project-links">
-
-                            <a
-                                href="#"
-                                aria-label="GitHub repository"
-                            >
-
-                                <i class="fa-brands fa-github"></i>
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="project-icon">
-
-                        <i class="fa-solid fa-comments"></i>
-
-                    </div>
-
-
-                    <h3>
-                        Rural Ordering System
-                    </h3>
-
-
-                    <p>
-
-                        A concept for a WhatsApp-based rural ordering,
-                        delivery and credit ledger platform designed
-                        for small village businesses.
-
-                    </p>
-
-
-                    <div class="tech-stack">
-
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>MySQL</span>
-
-                    </div>
-
-                </article>
-
-
-
-                <!-- MESSAGE PORTRAIT -->
-
-                <article class="project-card">
-
-
-                    <div class="project-top">
-
-                        <span class="project-number">
-                            03
-                        </span>
-
-                        <div class="project-links">
-
-                            <a
-                                href="https://github.com/Abhinav9517/message-portrait-studio"
-                                aria-label="GitHub repository"
-                            >
-
-                                <i class="fa-brands fa-github"></i>
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="project-icon">
-
-                        <i class="fa-solid fa-palette"></i>
-
-                    </div>
-
-
-                    <h3>
-                        Message Portrait Studio
-                    </h3>
-
-
-                    <p>
-
-                        An experimental project exploring creative
-                        representations of text and messages using
-                        programmatic visual techniques.
-
-                    </p>
-
-
-                    <div class="tech-stack">
-
-                        <span>Python</span>
-                        <span>Graphics</span>
-                        <span>ASCII</span>
-                        <span>Web</span>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- =================================================
-         EDUCATION
-    ================================================== -->
-
-    <section
-        class="section education-section"
-        id="education"
-    >
-
-        <div class="container">
-
-
-            <div class="section-heading">
-
-                <span class="section-number">
-                    04
-                </span>
-
-                <div>
-
-                    <p class="section-label">
-                        Education
-                    </p>
-
-                    <h2>
-                        My academic<br>
-                        journey.
-                    </h2>
-
-                </div>
-
-            </div>
-
-
-            <div class="timeline">
-
-
-                <!-- BTECH -->
-
-                <div class="timeline-item">
-
-                    <div class="timeline-dot"></div>
-
-
-                    <div class="timeline-content">
-
-                        <span class="timeline-date">
-                            August 2024 — August 2028
-                        </span>
-
-
-                        <h3>
-                            Bachelor of Technology
-                        </h3>
-
-
-                        <h4>
-                            Computer Science Engineering
-                        </h4>
-
-
-                        <p class="institution">
-
-                            Samrat Ashok Rajkiya Engineering College,
-                            Mirzapur, Uttar Pradesh
-
-                        </p>
-
-
-                        <p>
-
-                            Affiliated to Dr. A.P.J. Abdul Kalam
-                            Technical University, Lucknow.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-
-                <!-- CLASS XII -->
-
-                <div class="timeline-item">
-
-                    <div class="timeline-dot"></div>
-
-
-                    <div class="timeline-content">
-
-                        <span class="timeline-date">
-                            2022
-                        </span>
-
-
-                        <h3>
-                            Class XII
-                        </h3>
-
-
-                        <h4>
-                            Physics, Chemistry & Mathematics (PCM)
-                        </h4>
-
-
-                        <p class="institution">
-
-                            Gangotri Devi Inter College (GDIC),
-                            Sikanderpur, Ballia, Uttar Pradesh
-
-                        </p>
-
-
-                        <p class="percentage">
-
-                            Percentage:
-                            <strong>79%</strong>
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-
-                <!-- CLASS X -->
-
-                <div class="timeline-item">
-
-                    <div class="timeline-dot"></div>
-
-
-                    <div class="timeline-content">
-
-                        <span class="timeline-date">
-                            2020
-                        </span>
-
-
-                        <h3>
-                            Class X
-                        </h3>
-
-
-                        <p class="institution">
-
-                            Gangotri Devi Inter College (GDIC),
-                            Sikanderpur, Ballia, Uttar Pradesh
-
-                        </p>
-
-
-                        <p class="percentage">
-
-                            Percentage:
-                            <strong>83%</strong>
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- =================================================
-         RESUME
-    ================================================== -->
-
-    <section class="section resume-section" id="resume">
-
-        <div class="container">
-
-            <div class="resume-box">
-
-                <div class="resume-icon">
-
-                    <i class="fa-solid fa-file-lines"></i>
-
-                </div>
-
-
-                <div class="resume-content">
-
-                    <p class="section-label">
-                        Resume
-                    </p>
-
-                    <h2>
-                        Want the complete picture?
-                    </h2>
-
-                    <p>
-
-                        Download my resume for a concise overview of
-                        my education, skills, projects and technical
-                        background.
-
-                    </p>
-
-                </div>
-
-
-                <div class="resume-actions">
-
-                    <!-- Download -->
-
-                    <a
-                        href="assets/Abhinav_Kumar_Maurya_Resume.pdf"
-                        class="btn btn-primary"
-                        download
-                    >
-
-                        <i class="fa-solid fa-download"></i>
-
-                        Download Resume
-
-                    </a>
-
-
-                    <!-- Open -->
-
-                    <a
-                        href="assets/Abhinav_Kumar_Maurya_Resume.pdf"
-                        class="btn btn-secondary"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-
-                        View Resume
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- =================================================
-         CONTACT
-    ================================================== -->
-
-    <section
-        class="section contact-section"
-        id="contact"
-    >
-
-        <div class="container">
-
-
-            <div class="contact-box">
-
-
-                <div>
-
-                    <p class="section-label">
-                        What's next?
-                    </p>
-
-
-                    <h2>
-
-                        Let's build something
-                        <span class="gradient-text">
-                            interesting.
-                        </span>
-
-                    </h2>
-
-
-                    <p>
-
-                        I'm open to internships, projects,
-                        collaborations and interesting technical
-                        opportunities.
-
-                    </p>
-
-                </div>
-
-
-                <!-- Replace email -->
-
-                <a
-                    href="mailto:abhinavmaurya115@gmail.com"
-                    class="btn btn-primary"
-                >
-
-                    Get in touch
-
-                    <i class="fa-solid fa-arrow-right"></i>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    View Resume
 
                 </a>
 
@@ -1186,40 +832,78 @@
 
         </div>
 
-    </section>
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="section contact-section" id="contact">
+
+    <div class="container">
+
+        <div class="contact-box">
+
+            <div>
+
+                <p class="section-label">
+                    What's next?
+                </p>
+
+                <h2>
+                    Let's build something
+                    <span class="gradient-text">
+                        interesting.
+                    </span>
+                </h2>
+
+                <p>
+                    I'm open to software development internships,
+                    web development opportunities, projects,
+                    collaborations and interesting technical
+                    challenges.
+                </p>
+
+            </div>
+
+
+            <a href="mailto:abhinavmaurya115@gmail.com"
+               class="btn btn-primary">
+
+                Get in touch
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
 
 </main>
 
 
-
-<!-- =====================================================
-     FOOTER
-===================================================== -->
+<!-- FOOTER -->
 
 <footer>
 
     <div class="container footer-content">
 
         <p>
-
-            ©
-            <span id="year"></span>
-
+            © <span id="year"></span>
             Abhinav Kumar Maurya
-
         </p>
 
-
         <p class="footer-code">
-
             Built with curiosity &lt;/&gt;
-
         </p>
 
     </div>
 
 </footer>
-
 
 
 <script src="script.js"></script>
